@@ -1,0 +1,1 @@
+I rebuilt my portfolio like a product: a bento grid of live project demos on React + Vite, a Node + Postgres API underneath, and a visit tracker that emails me who stopped by and what they opened. https://monishputtu.com
