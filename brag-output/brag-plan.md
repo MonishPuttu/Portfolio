@@ -23,3 +23,15 @@
 | 4 | 11.6–15.6 | **Backend** | Mail notification + the real visit-report email — "It emails me when someone visits." |
 | 5 | 15.6–18.4 | **Stack** | "React front. Node back. Postgres underneath." + stack chips |
 | 6 | 18.4–21.0 | **Outro** | Logo + "Production systems, shipped end to end." + monishputtu.com |
+
+## Voice-over version (38s)
+The final `brag.mp4` is the extended cut with narration. Voice: Kokoro TTS (`af_heart`), generated locally. Each scene's timeline was stretched to fit its line (entrances and transitions keep their original speed; only the hold in the middle of each scene slows down), the soundtrack was re-timed to match, and the music ducks under the voice. Some spellings below are written for the voice, e.g. "Ani-Talk", "R-x Check".
+
+| # | Time | Narration |
+|---|------|-----------|
+| 1 | 0.0–4.6s | This is Monish Puttu's portfolio, and it's built like a product. |
+| 2 | 4.6–10.9s | Every project gets its own tile, with a video demo, and a full case study one click away. |
+| 3 | 10.9–18.0s | Skills are backed by evidence, not adjectives, next to open source work, awards, and the full toolchain. |
+| 4 | 18.0–27.2s | Behind it, a Node backend tracks each visit and emails a report: where visitors came from, what they read, and which projects they opened. |
+| 5 | 27.2–31.9s | React and Vite on the front. Express and Postgres underneath. |
+| 6 | 31.9–38.1s | Production systems, shipped end to end. Visit monish puttu dot com. |
